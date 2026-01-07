@@ -1,0 +1,65 @@
+.store-map {
+  padding: 20px;
+  background: var(--bg-primary);
+}
+
+.store-info {
+  background: var(--bg-card);
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border-color);
+}
+
+.store-info h2 {
+  margin: 0 0 12px 0;
+  color: var(--text-primary);
+  font-size: 24px;
+}
+
+.store-address {
+  color: var(--text-secondary);
+  margin: 0 0 20px 0;
+  font-size: 16px;
+}
+
+.navigate-btn {
+  background: var(--accent-primary);
+  color: var(--text-primary);
+  border: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s;
+  box-shadow: 0 4px 12px rgba(83, 168, 182, 0.3);
+}
+
+.navigate-btn:hover {
+  background: var(--accent-secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(83, 168, 182, 0.4);
+}
+
+.navigate-btn:active {
+  transform: scale(0.98);
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  background: var(--bg-card);
+  border-radius: 16px;
+  border: 2px dashed var(--border-color);
+}
+
+.leaflet-container {
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border-color);
+}
